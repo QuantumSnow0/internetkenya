@@ -1,26 +1,38 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #edf6ff;
   --foreground: #171717;
+  --surface: #ffffff;
+  --primary: #006aeb;
+  --muted: #5c6f82;
+  --search-panel: #1a3052;
+  --search-input: #ffffff;
+  --search-button: #006aeb;
+  --search-button-text: #ffffff;
+  --find-section: #f2f7f7;
 }
+
+/* Fallbacks above match blueTheme — layout overrides via themeCssVars() */
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-surface: var(--surface);
+  --color-primary: var(--primary);
+  --color-muted: var(--muted);
+  --color-search-panel: var(--search-panel);
+  --color-search-input: var(--search-input);
+  --color-search-button: var(--search-button);
+  --color-search-button-text: var(--search-button-text);
+  --color-find-section: var(--find-section);
+  --font-title: var(--font-google-sans), ui-sans-serif, sans-serif;
+  --font-nav: var(--font-proxima-nova), ui-sans-serif, sans-serif;
+  --font-hero: var(--font-open-sans), ui-sans-serif, sans-serif;
+  --font-find: var(--font-bodoni-moda), Georgia, serif;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
